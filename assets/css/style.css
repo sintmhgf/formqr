@@ -1,0 +1,103 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(88, 183, 255);
+    align-items: center;
+    height: 100px;
+}
+.logo{
+    display: flex;
+    justify-content:space-between;
+}
+.logo img{
+    width: 60px;
+    height: 60px;
+}
+.ket-logo{
+    margin: 0px;
+    padding: 0px;
+}
+.nav-header{
+    display: flex;
+}
+.nav-header button{
+    background-color: rgb(88, 183, 255);
+    color: #ffffff;
+    border: none;
+    margin: 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+    width: 80px;
+    height: 40px;
+}
+.nav-header button:hover{
+    transform: scale(120%);
+}
+.nav-header button:active{
+    background-color: #ffffff;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+    color:  rgb(88, 183, 255);
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    gap: 20px;
+    background-color: rgba(124, 124, 124, 0.178);
+    padding: 20px;
+}
+.judul{
+    display: flex;
+    justify-content: center;
+}
+.nama, .nowa, .email, .asal{
+    display: flex;
+    flex-direction: column;
+}
+.kontak{
+    display: flex;
+    justify-content: space-between;
+}
+input{
+    border-radius: 10px;
+    height: 40px;
+    border-color: none;
+}
+.kontak input{
+    width:300px
+}
+.btn-daftar {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.btn-daftar button {
+  width: 100%;
+  padding: 14px 24px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+  transition: all 0.2s ease;
+}
+
+.btn-daftar button:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.4);
+}
+/* Responsif untuk layar HP */
+@media (max-width: 600px) {
+  .kontak {
+    flex-direction: column;
+  }
+}
