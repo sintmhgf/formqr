@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body">
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="Logo">
+            <div class="ket-logo">
+                <h1>namaweb0</h1>
+                <p >keterangan</p>
+            </div>
+        </div>
+        <div class="nav-header">
+            <div>
+                <a href="index.html"><button id="button-header" >Peserta</button></a>
+            </div>
+            <div>
+                <a href="login.html"><button id="button-header">Login Panitia</button></a>
+        </div>
+    </header>
+    <div class="content">
+        <div class="judul">
+            <h1>Formulir Pendaftaran Peseta</h1>
+        </div>
+        <div class="nama">
+            <label for="nama">Nama</label>
+            <input type="text" placeholder="Masukan Nama Lengkap">
+        </div>
+        <div class="kontak">
+            <div class="email">
+                <label for="email">Alamat Email</label>
+                <input type="email" placeholder="contoh@gmail">
+            </div>
+            <div class="nowa">
+                <label for="nowa">No WhatsApp</label>
+                <input type="tel" inputmode="numeric" pattern="[0-9]{10,15}"p placeholder="contoh 081234567890" title="Masukan 10 sampai 15 digit angka tanpa spasi" required>
+            </div>
+        </div>
+        <div class="asal">
+            <label for="asal">Instansi/Universitas/Perusahaan/</label>
+            <input type="text" placeholder="Contoh: UNIVERSITAS PERWIRA PURBALINGGA ">
+        </div>
+        <div class="btn-daftar">
+        <button type="submit">Daftar dan Dapatkan E-</button>
+    </div>
+    </div>
+    
+    <script src="panitia.js"></script>
+    <script src="peserta.js"></script>
+</body>
+</html>
